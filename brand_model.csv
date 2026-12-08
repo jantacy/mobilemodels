@@ -4084,6 +4084,7 @@ huawei,LMR-LX9,en,华为, HUAWEI Pura 80 Pro
 huawei,LMU-LX9,en,华为, HUAWEI Pura 80 Ultra
 huawei,MLN-LX9,en,华为, HUAWEI Pura 90s Pro
 huawei,SCA-LX9,en,华为, HUAWEI Pura 90s Pro Max
+huawei,HOP-LX9,en,华为, HUAWEI Pura X Max
 huawei,FIG-LA1,en,华为, HUAWEI P smart
 huawei,FIG-LX1,en,华为, HUAWEI P smart
 huawei,FIG-LX2,en,华为, HUAWEI P smart
@@ -5222,10 +5223,14 @@ mitv,L55RC-AP,cn,小米电视, REDMI 电视 A Pro 55 2026
 mitv,L65RC-AP,cn,小米电视, REDMI 电视 A Pro 65 2026
 mitv,L70RB-APD,cn,小米电视, REDMI 电视 A Pro 70 2026
 mitv,L75RC-AP,cn,小米电视, REDMI 电视 A Pro 75 2026
+mitv,L55RD-AP,cn,小米电视, REDMI 电视 A Pro 55 2027
 mitv,L55RD-APD,cn,小米电视, REDMI 电视 A Pro 55 2027 优选版
+mitv,L65RD-AP,cn,小米电视, REDMI 电视 A Pro 65 2027
 mitv,L65RD-APD,cn,小米电视, REDMI 电视 A Pro 65 2027 优选版
+mitv,L75RD-AP,cn,小米电视, REDMI 电视 A Pro 75 2027
 mitv,L75RD-APD,cn,小米电视, REDMI 电视 A Pro 75 2027 优选版
 mitv,L85RD-APD,cn,小米电视, REDMI 电视 A Pro 85 2027 优选版
+mitv,L100RD-APD,cn,小米电视, REDMI 电视 A Pro 100 2027 优选版
 mitv,L50M5-RK,cn,小米电视, Redmi 智能电视 X50 (2020)
 mitv,L55M5-RK,cn,小米电视, Redmi 智能电视 X55 (2020)
 mitv,L65M5-RK,cn,小米电视, Redmi 智能电视 X65 (2020)
@@ -5279,6 +5284,8 @@ mitv,L85RC-MAXE,cn,小米电视, REDMI 电视 MAX 85 一级能效版
 mitv,L85RC-AP,cn,小米电视, REDMI 电视 MAX 85 2026
 mitv,L100RC-MAXE,cn,小米电视, REDMI 电视 MAX 100 一级能效版
 mitv,L100RC-AP,cn,小米电视, REDMI 电视 MAX 100 2026
+mitv,L85RD-AP,cn,小米电视, REDMI 电视 MAX 85 2027
+mitv,L100RD-AP,cn,小米电视, REDMI 电视 MAX 100 2027
 mitv,P27UDA-RGP,cn,小米电视, REDMI 显示器 G Pro 27U
 mitv,P27UEA-RGP,cn,小米电视, REDMI 显示器 G Pro 27U 2026
 mitv,P32UEA-RGP,cn,小米电视, REDMI 显示器 G Pro 32U 2026
@@ -9231,6 +9238,8 @@ vivo,V2527A,cn,VIVO, vivo S50 Pro mini
 vivo,V2571A,cn,VIVO, vivo S60
 vivo,V2572A,cn,VIVO, vivo S60 元气版
 vivo,V2620A,cn,VIVO, vivo S60t
+vivo,V2637A,cn,VIVO, vivo S70
+vivo,V2626A,cn,VIVO, vivo S70 旗舰版
 vivo,V1901A,cn,VIVO, vivo Y3 全网通版
 vivo,V1901T,cn,VIVO, vivo Y3 移动全网通版
 vivo,V1930A,cn,VIVO, vivo Y3 标准版 全网通版
@@ -9455,9 +9464,9 @@ vivo,V2453A,cn,VIVO, iQOO Z10 Turbo Pro
 vivo,V2507A,cn,VIVO, iQOO Z10 Turbo+
 vivo,V2445A,cn,VIVO, iQOO Z10x
 vivo,V2536A,cn,VIVO, iQOO Z11 Turbo
-vivo,V2551A,cn,VIVO, iQOO Z11
+vivo,V2551A,cn,VIVO, iQOO Z11 / iQOO Z11 活力版
 vivo,V2532A,cn,VIVO, iQOO Z11x
-vivo,V2559UA,cn,VIVO, iQOO Z11i
+vivo,V2559UA,cn,VIVO, iQOO Z11i / iQOO Z11i m 版
 vivo,V2603A,cn,VIVO, iQOO Z11S
 vivo,V2023A,cn,VIVO, iQOO U1
 vivo,V2065A,cn,VIVO, iQOO U1x
@@ -9705,6 +9714,7 @@ vivo,V2565,en,VIVO, vivo Y05
 vivo,V2606,en,VIVO, vivo Y05e
 vivo,V2556,en,VIVO, vivo Y05i
 vivo,V2650,en,VIVO, vivo Y05i
+vivo,V2668,en,VIVO, vivo Y05s
 vivo,V2575,en,VIVO, vivo Y11 5G
 vivo,V2028,en,VIVO, vivo Y11s
 vivo,V2669,en,VIVO, vivo Y11s 5G
@@ -9889,6 +9899,7 @@ vivo,I2220,en,VIVO, iQOO 12
 vivo,I2401,en,VIVO, iQOO 13
 vivo,I2501,en,VIVO, iQOO 15
 vivo,I2508,en,VIVO, iQOO 15R
+vivo,I2606,en,VIVO, iQOO 16s
 vivo,I2202,en,VIVO, iQOO Neo6
 vivo,I2214,en,VIVO, iQOO Neo7
 vivo,I2217,en,VIVO, iQOO Neo7 Pro
@@ -9923,14 +9934,16 @@ vivo,I2505,en,VIVO, iQOO Z10R 5G Global
 vivo,I2512,en,VIVO, iQOO Z11 5G
 vivo,I2507,en,VIVO, iQOO Z11x 5G
 vivo,I2605,en,VIVO, iQOO Z11xa 5G
-vivo,I2510,en,VIVO, iQOO Z11 Lite 5G
+vivo,I2510,en,VIVO, iQOO Z11 Lite 44W 5G
 vivo,I2515,en,VIVO, iQOO Z11 Lite 44W 5G
+vivo,I2516,en,VIVO, iQOO Z12 Lite 5G
 vivo,J2505,en,VIVO, JOVI X300 FE
 vivo,J2510,en,VIVO, JOVI X300 Ultra
 vivo,V2427,en,VIVO, JOVI V50
 vivo,V2440,en,VIVO, JOVI V50 Lite 5G
 vivo,J2507,en,VIVO, JOVI V70 5G
 vivo,J2607,en,VIVO, JOVI V80
+vivo,J2612,en,VIVO, JOVI V80 FE
 vivo,J2502,en,VIVO, JOVI T1 5G
 vivo,V2425,en,VIVO, JOVI Y19s
 vivo,V2454,en,VIVO, JOVI Y19s
