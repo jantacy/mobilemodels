@@ -4294,6 +4294,7 @@ huawei,DBY2-L09,en,华为, HUAWEI MatePad Air LTE
 huawei,BKY-W09,en,华为, HUAWEI MatePad 12 X Wi-Fi
 huawei,LRT-W09,en,华为, HUAWEI MatePad 12 X 2025 Wi-Fi
 huawei,WKI-W09,en,华为, HUAWEI MatePad Air 2026 Wi-Fi
+huawei,AST-W09,en,华为, HUAWEI MatePad Air Z Wi-Fi
 huawei,MRX-W09,en,华为, HUAWEI MatePad Pro 10.8 Wi-Fi
 huawei,MRX-W29,en,华为, HUAWEI MatePad Pro 10.8 Wi-Fi
 huawei,MRX-AL09,en,华为, HUAWEI MatePad Pro 10.8 LTE
@@ -10002,8 +10003,10 @@ xiaomi-wear,M2320W1,cn,小米, Xiaomi Watch 2
 xiaomi-wear,M2234W1,cn,小米, Xiaomi Watch 2 Pro 蓝牙版
 xiaomi-wear,M2233W1,cn,小米, Xiaomi Watch 2 Pro LTE
 xiaomi-wear,M2501W1,cn,小米, Xiaomi Watch 5 蓝牙版
-xiaomi-wear,M2505W1,cn,小米, Xiaomi Watch 5 LTE
+xiaomi-wear,M2505W1,cn,小米, Xiaomi Watch 5 eSIM 版
 xiaomi-wear,M2501W1,cn,小米, Xiaomi Watch 5 国际版
+xiaomi-wear,M2609W1,cn,小米, Xiaomi Watch 6 蓝牙版
+xiaomi-wear,M2522W1,cn,小米, Xiaomi Watch 6 eSIM 版
 xiaomi-wear,REDMIWT02,cn,小米, Mi Watch Lite 国际版
 xiaomi-wear,XMWT06,cn,小米, 小米手表 Color
 xiaomi-wear,XMWTCL01,cn,小米, 小米手表 Color 运动版 国行版
@@ -10031,6 +10034,8 @@ xiaomi-wear,M2517W1,cn,小米, Xiaomi Watch S5 eSIM 版
 xiaomi-wear,M2606W1,cn,小米, Xiaomi Watch S5 41mm
 xiaomi-wear,M2607W1,cn,小米, Xiaomi Watch S5 透明版
 xiaomi-wear,M2442G1,cn,小米, Xiaomi AI Glasses
+xiaomi-wear,M2557G1,cn,小米, Xiaomi AI Glasses Pro 大框
+xiaomi-wear,M2563G1,cn,小米, Xiaomi AI Glasses Pro 小框
 xiaomi-wear,HMSH01GE,cn,小米, Redmi 手环
 xiaomi-wear,M2101B1,cn,小米, Redmi Smart Band Pro 国际版
 xiaomi-wear,M2225B1,cn,小米, Redmi 手环 2
@@ -10276,6 +10281,8 @@ xiaomi,2602DPT53I,cn,小米, Xiaomi 17T 印度版
 xiaomi,M025EC,cn,小米, Xiaomi 17T Pro 国行版
 xiaomi,2602EPTC0G,cn,小米, Xiaomi 17T Pro 国际版
 xiaomi,2602EPTC0R,cn,小米, Xiaomi 17T Pro 日本版 (无锁)
+xiaomi,M261DB,cn,小米, Xiaomi 18 国行版
+xiaomi,26122PN61G,cn,小米, Xiaomi 18 国际版
 xiaomi,M610BB,cn,小米, Xiaomi 18 Pro 国行版
 xiaomi,2609BPN61G,cn,小米, Xiaomi 18 Pro 国际版
 xiaomi,2609BPN61I,cn,小米, Xiaomi 18 Pro 印度版
@@ -11094,6 +11101,7 @@ xiaomi,2512BPNDAC,cn,小米, Xiaomi 17 Ultra / Xiaomi 17 Ultra by Leica (非卫�
 xiaomi,25128PNA1C,cn,小米, Xiaomi 17 Ultra by Leica (卫星通讯)
 xiaomi,M531DA,cn,小米, Xiaomi 17T
 xiaomi,M025EC,cn,小米, Xiaomi 17T Pro
+xiaomi,M261DB,cn,小米, Xiaomi 18
 xiaomi,M610BB,cn,小米, Xiaomi 18 Pro
 xiaomi,M154FF,cn,小米, Xiaomi 18 Pro Max
 xiaomi,M1810E5E,cn,小米, 小米 MIX 3
@@ -11331,6 +11339,8 @@ xiaomi,M531DA,en,小米, Xiaomi 17T China
 xiaomi,2602EPTC0G,en,小米, Xiaomi 17T Pro Global
 xiaomi,2602EPTC0R,en,小米, Xiaomi 17T Pro Japan (SIM Free)
 xiaomi,M025EC,en,小米, Xiaomi 17T Pro China
+xiaomi,26122PN61G,en,小米, Xiaomi 18 Global
+xiaomi,M261DB,en,小米, Xiaomi 18 China
 xiaomi,2609BPN61G,en,小米, Xiaomi 18 Pro Global
 xiaomi,2609BPN61I,en,小米, Xiaomi 18 Pro India
 xiaomi,M610BB,en,小米, Xiaomi 18 Pro China
