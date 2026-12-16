@@ -2144,7 +2144,7 @@ honor,LOG-AN00,cn,荣耀, 荣耀畅玩 70 Plus 5G / 荣耀畅玩 70m Plus 5G
 honor,NLA-AL00,cn,荣耀, 荣耀畅玩 70C
 honor,LAB-AN00,cn,荣耀, 荣耀畅玩 80 Plus 5G
 honor,LOG-AN10,cn,荣耀, 荣耀畅玩 80 Pro 5G
-honor,MRK-AN00,cn,荣耀, 荣耀畅玩 90 Plus
+honor,MRK-AN00,cn,荣耀, 荣耀畅玩 90 Pro
 honor,S8-701w,cn,荣耀, 荣耀平板 Wi-Fi 版
 honor,S8-701u,cn,荣耀, 荣耀平板 3G 版
 honor,T1-821w,cn,荣耀, 荣耀平板优享版
@@ -2224,6 +2224,7 @@ honor,ELE2-W19,cn,荣耀, 荣耀平板 X10 Pro 柔光版 11.5 英寸 Wi-Fi 版
 honor,YAG-W09,cn,荣耀, 荣耀平板 X10 Pro Max 13 英寸 Wi-Fi 版
 honor,YAG-W19,cn,荣耀, 荣耀平板 X10 Pro Max 柔光版 13 英寸 Wi-Fi 版
 honor,ONL-W09,cn,荣耀, 荣耀平板 X10 Mini 9.7 英寸 Wi-Fi 版
+honor,HLN-AN00,cn,荣耀, 荣耀平板 X10 Note 7.5 英寸 5G 版
 honor,ELE2-W19,cn,荣耀, 荣耀护眼学习机 火火兔版 11.5 英寸 Wi-Fi 版
 honor,HDN-W09,cn,荣耀, 荣耀 Waterplay 10.1 英寸 Wi-Fi 版
 honor,HDN-L09,cn,荣耀, 荣耀 Waterplay 10.1 英寸 LTE 版
@@ -6166,6 +6167,8 @@ oneplus,PYR110,cn,一加, 一加 Turbo 6X Pro 国行版
 oneplus,PYB110,cn,一加, 一加 16 国行版
 oneplus,PYF110,cn,一加, 一加 Ace 7 国行版
 oneplus,PMS110,cn,一加, 一加 Ace 7 Pro 国行版
+oneplus,PYN110,cn,一加, 一加 Turbo 7 国行版
+oneplus,PYP110,cn,一加, 一加 Turbo 7 Pro 国行版
 oneplus,AC2001,cn,一加, 一加 Nord 印度版
 oneplus,AC2003,cn,一加, 一加 Nord 欧洲版 / 国际版
 oneplus,DN2101,cn,一加, 一加 Nord 2 印度版
@@ -6226,6 +6229,9 @@ oneplus,OPD2505,cn,一加, 一加平板 Go 2 5G 国际版
 oneplus,OPD2508,cn,一加, 一加平板 2 (2025) 国行版
 oneplus,OPD2513,cn,一加, 一加平板 3 Pro 国行版
 oneplus,OPD2514,cn,一加, 一加平板 4 国际版
+oneplus,OPD2607,cn,一加, 一加平板 Go 2r Wi-Fi 印度版
+oneplus,OPD2608,cn,一加, 一加平板 Go 2r LTE 印度版
+oneplus,OPD2621,cn,一加, 一加平板 Go 2r Lite Edition 印度版
 oneplus,W101IN,cn,一加, 一加 Band 印度版
 oneplus,OPBBE221,cn,一加, 一加 Nord Watch 印度版
 oneplus,W301CN,cn,一加, 一加手表 国行版 / Cyberpunk 2077 限定版
@@ -6375,6 +6381,8 @@ oneplus,PYR110,en,一加, OnePlus Turbo 6X Pro China
 oneplus,PYB110,en,一加, OnePlus 16 China
 oneplus,PYF110,en,一加, OnePlus Ace 7 China
 oneplus,PMS110,en,一加, OnePlus Ace 7 Pro China
+oneplus,PYN110,en,一加, OnePlus Turbo 7 China
+oneplus,PYP110,en,一加, OnePlus Turbo 7 Pro China
 oneplus,AC2001,en,一加, OnePlus Nord India
 oneplus,AC2003,en,一加, OnePlus Nord Europe / Global
 oneplus,DN2101,en,一加, OnePlus Nord 2 India
@@ -6435,6 +6443,9 @@ oneplus,OPD2505,en,一加, OnePlus Pad Go 2 5G Global
 oneplus,OPD2508,en,一加, OnePlus Pad 2 (2025) China
 oneplus,OPD2513,en,一加, OnePlus Pad 3 Pro China
 oneplus,OPD2514,en,一加, OnePlus Pad 4 Global
+oneplus,OPD2607,en,一加, OnePlus Pad Go 2r Wi-Fi India
+oneplus,OPD2608,en,一加, OnePlus Pad Go 2r LTE India
+oneplus,OPD2621,en,一加, OnePlus Pad Go 2r Lite Edition India
 oneplus,W101IN,en,一加, OnePlus Band India
 oneplus,OPBBE221,en,一加, OnePlus Nord Watch India
 oneplus,W301CN,en,一加, OnePlus Watch China / Cyberpunk 2077 Limited Edition
